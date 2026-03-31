@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<title>Dashboard</title>
+</head>
+<body>
+  <h1>Welcome to your Energy Dashboard</h1>
+  <button onclick="window.location.href='reports.html'">Go to Reports</button>
+
+  <div>
+    <input type="text" id="name" placeholder="Appliance Name"/>
+    <input type="number" id="voltage" placeholder="Voltage"/>
+    <input type="number" id="current" placeholder="Current"/>
+    <input type="number" id="hours" placeholder="Hours/Day"/>
+    <button id="addApplianceBtn">Add Appliance</button>
+  </div>
+
+  <h2>Appliances</h2>
+  <table border="1" id="appliancesTable">
+    <tr>
+      <th>Name</th><th>Voltage</th><th>Current</th><th>Hours</th><th>Power(W)</th><th>Energy(kWh)</th><th>Cost($)</th>
+    </tr>
+  </table>
+
+<script src="js/main.js"></script>
+</body>
+</html>

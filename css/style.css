@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: #f0f4f8; color: #333; text-align:center; }
+.login-container { margin-top:50px; padding:20px; background:white; display:inline-block; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.2);}
+input, button { margin:5px; padding:10px; border-radius:5px; border:1px solid #ccc; }
+button { cursor:pointer; background:#6c63ff; color:white; border:none; }
+button:hover { background:#574fd6; }

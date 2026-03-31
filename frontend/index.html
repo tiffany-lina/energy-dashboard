@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<title>Smart Energy Dashboard - Login</title>
+</head>
+<body>
+  <div class="login-container">
+    <h1>Smart Energy Login</h1>
+    <input type="text" id="industry" placeholder="Enter your Industry/ Hospital name" />
+    <button id="loginBtn">Login</button>
+  </div>
+
+<script>
+document.getElementById('loginBtn').addEventListener('click', () => {
+    const industry = document.getElementById('industry').value;
+    if(industry) {
+        localStorage.setItem('industry', industry);
+        window.location.href = 'dashboard.html';
+    } else alert('Enter a name');
+});
+</script>
+</body>
+</html>
