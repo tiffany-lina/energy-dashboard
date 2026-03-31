@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Energy Dashboard - Creative Edition</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- Login / Signup Page -->
+  <section id="loginPage" class="page active">
+    <div class="login-box">
+      <h2 id="formTitle">Login</h2>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button id="loginBtn">Login</button>
+      <p id="toggleForm">Don't have an account? <span id="signupLink">Create one</span></p>
+    </div>
+  </section>
+
+  <!-- Main App Pages -->
+  <section id="mainApp" class="page">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">EnergyDash+</div>
+      <ul class="nav-links">
+        <li><a href="#" data-page="home" class="active">Home</a></li>
+        <li><a href="#" data-page="about">About</a></li>
+        <li><a href="#" data-page="settings">Settings</a></li>
+        <li><a href="#" id="logout">Logout</a></li>
+      </ul>
+    </nav>
+
+    <!-- Pages -->
+    <div class="page-content">
+
+      <!-- Home / Dashboard -->
+      <div id="home" class="app-page active">
+        <header class="hero">
+          <h1>Enter Your Organization</h1>
+          <input type="text" id="orgInput" placeholder="Organization Name">
+          <button id="getData">Get Energy Info</button>
+        </header>
+
+        <!-- Energy Mood -->
+        <div id="energyMood" class="energy-mood">😐</div>
+
+        <!-- Dashboard Grid -->
+        <section class="dashboard" id="dashboardCards"></section>
+      </div>
+
+      <!-- About -->
+      <div id="about" class="app-page">
+        <div class="content">
+          <h2>About EnergyDash+</h2>
+          <p>EnergyDash+ is the world's first dashboard combining predictive per-machine recommendations, carbon footprint heatmaps, gamification, energy mood AI, scenario simulations, and weather-aware energy guidance. All in a single interface designed for modern organizations aiming to reduce costs and carbon emissions.</p>
+        </div>
+      </div>
+
+      <!-- Settings -->
+      <div id="settings" class="app-page">
+        <div class="content">
+          <h2>Settings</h2>
+          <label>Temperature Unit:</label>
+          <select id="tempUnit">
+            <option value="C">Celsius</option>
+            <option value="F">Fahrenheit</option>
+          </select>
+          <br><br>
+          <label>Dark Mode:</label>
+          <input type="checkbox" id="darkMode">
+        </div>
+      </div>
+
+    </div>
+
+    <footer>
+      <p>© 2026 Energy Dashboard+. All rights reserved.</p>
+    </footer>
+
+  </section>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
